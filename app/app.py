@@ -1,4 +1,4 @@
-"""Student Task Tracker: a small web app used to demonstrate the CI/CD pipeline."""
+<h1>Student Task Manager – CI/CD Deployment</h1>
 import os
 
 from flask import Flask, jsonify, render_template_string, request
@@ -25,7 +25,7 @@ def create_app():
     tasks = ["Finish DevOps report", "Prepare for viva"]
 
     def version():
-        return os.getenv("APP_VERSION", "dev")
+        return os.getenv("APP_VERSION", "2.0")
 
     @app.get("/")
     def home():
